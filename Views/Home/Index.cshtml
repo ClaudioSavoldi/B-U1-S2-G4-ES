@@ -1,0 +1,20 @@
+﻿@model B_U1_S2_G4_ES.ViewModel.BigliettoViewModel
+@using B_U1_S2_G4_ES.Models
+@{
+    ViewData["Title"] = "Home Page";
+
+    
+}
+
+<div class="text-center">
+    <ol>
+        @foreach (var sala in (List<Sala>)ViewBag.listaSale)
+        {
+            <li>
+                @sala.NomeSala---@sala.Capienza
+            </li>
+        }
+    </ol>
+
+    
+</div>
